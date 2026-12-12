@@ -24,7 +24,7 @@ from fastapi.staticfiles import StaticFiles
 
 BASE_DIR = Path(__file__).resolve().parent
 STATIC_DIR = BASE_DIR / "static"
-DB_NAME = BASE_DIR / "agent.db"
+DB_NAME = Path("/tmp/database.db")
 
 load_dotenv(BASE_DIR / ".env")
 
